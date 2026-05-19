@@ -1,0 +1,8 @@
+{
+  "name": "ECHO CLONE",
+  "description": "An AI-driven top-down cyberpunk roguelite where every completed run creates an AI-controlled clone based on your exact behavior patterns. Face the weaponized memory of yourself.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
